@@ -1,4 +1,4 @@
-# Guia de procedimentos
+# Por que ?
 Ajude e contribua com esta página. Coloque o que você acha importante para melhorar o processo de comunicação e desenvolvimento no setor.
 
 ## 1. Não faça sozinho
