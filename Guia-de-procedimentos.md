@@ -6,5 +6,5 @@ Antes de começar a desenvolver, escreva a sua ideia no canal apropriado (normal
 
 Assim, além de envolver mais pessoas no processo, certamente soluções melhores irão aparecer.
 
-## Use o github
+## 2. Use o github
 Use o github para documentar este processo. É muito mais fácil. Lá mesmo você pode marcar os colegas para revisar e conversar sobre a solução do problema e depois tudo fica disponível para a equipe de maneira clara e organizada.
