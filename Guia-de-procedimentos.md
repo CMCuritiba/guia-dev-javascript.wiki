@@ -11,3 +11,6 @@ Use o github para documentar este processo. É muito mais fácil. Lá mesmo voc�
 
 ## 3. Dev não tem acesso à produção
 A aplicação deve ter um processo de deploy que possa ser feito pelos responsáveis do setor de infra. O setor de desenvolvimento não deve ter acesso à servidores de produção muito menos saber as senhas dos mesmos.
+
+## 4. Só faça commit se todos os testes passarem
+Testes são importantíssimos para manter a qualidade da aplicação. Então, antes de fazer um commit e/ou um pull request, rode os testes localmente para garantir que as suas alterações não quebraram qualquer código do sistema. Isso garante um processo muito mais tranquilo e sem surpresas desagradáveis.
