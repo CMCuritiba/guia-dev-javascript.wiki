@@ -8,3 +8,6 @@ Assim, além de envolver mais pessoas no processo, certamente soluções melhore
 
 ## 2. Use o github
 Use o github para documentar este processo. É muito mais fácil. Lá mesmo você pode marcar os colegas para revisar e conversar sobre a solução do problema e depois tudo fica disponível para a equipe de maneira clara e organizada.
+
+## 3. Dev não tem acesso à produção
+A aplicação deve ter um processo de deploy que possa ser feito pelos responsáveis do setor de infra. O setor de desenvolvimento não deve ter acesso à servidores de produção muito menos saber as senhas dos mesmos.
